@@ -1,7 +1,7 @@
 /* Cifário: deixa o aplicativo disponível sem internet. As músicas ficam no banco local, não aqui. */
-const VERSAO = 'cifario-v3';
+const VERSAO = 'cifario-v5';
 const NUCLEO = './index.html';
-const EXTRAS = ['./manifest.webmanifest', './icon-180.png', './icon-512.png'];
+const EXTRAS = ['./manifest.webmanifest', './icon-180.png', './icon-512.png', './ocr-lib.js', './ocr-worker.js', './ocr-core.wasm.js', './por.traineddata'];
 self.addEventListener('install', (e) => e.waitUntil((async () => {
   const c = await caches.open(VERSAO);
   await c.add(new Request(NUCLEO, { cache: 'reload' }));
